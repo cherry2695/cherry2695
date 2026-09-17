@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Chanikya
+## 👋 Hi, I'm Chanikya
 
 ### 💻 Full-Stack Developer | UI/UX & Graphic Designer
 
-# 💫 About Me:
+## 💫 About Me:
 🎓 Computer Science Undergraduate<br>🌐 MERN Stack & WordPress Developer<br>🎨 Graphic Designer & UI/UX Enthusiast<br>💻 Certified Servicenow System Administrator<br>☁️ OCI Certified Foundations Associate <br>🚀 Passionate about creating intuitive and user-friendly digital experiences<br>🤝 Open to collaboration on web development and design projects<br>
 
 ## 💻 Tech Stack
@@ -60,13 +60,13 @@
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge\&logo=wordpress\&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge\&logo=servicenow\&logoColor=white)
 
-## 🌐 Socials:
+### 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kedin.com/in/amancha-chanikya/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@chanikya955) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chanikya955@gmail.com) 
 
 
-# 📊 GitHub Stats:
+
+
+## 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=cherry2695&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=cherry2695&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=cherry2695&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

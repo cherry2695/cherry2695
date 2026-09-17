@@ -1,6 +1,6 @@
-## 👋 Hi, I'm Chanikya
+## Hi, I'm Chanikya
 
-### 💻 Full-Stack Developer | UI/UX & Graphic Designer
+Full-Stack Developer | UI/UX & Graphic Designer
 
 ## 💫 About Me:
 🎓 Computer Science Undergraduate<br>🌐 MERN Stack & WordPress Developer<br>🎨 Graphic Designer & UI/UX Enthusiast<br>💻 Certified Servicenow System Administrator<br>☁️ OCI Certified Foundations Associate <br>🚀 Passionate about creating intuitive and user-friendly digital experiences<br>🤝 Open to collaboration on web development and design projects<br>
